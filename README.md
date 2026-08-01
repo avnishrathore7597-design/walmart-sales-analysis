@@ -143,16 +143,6 @@ notebooks/walmart_sales_analysis.ipynb
 # 📸 Project Screenshots
 
 Screenshots of the generated charts are available in the **images/** folder.
-
----
-
-# 🔮 Future Improvements
-
-- Perform SQL analysis using the same dataset.
-- Build an interactive Power BI dashboard.
-- Add advanced statistical analysis.
-- Create machine learning models for sales forecasting.
-
 ---
 
 # 👨‍💻 Author
